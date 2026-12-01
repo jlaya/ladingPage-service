@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es" class="scroll-smooth dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -17,41 +17,48 @@
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
           },
+          colors: {
+            surface: {
+              DEFAULT: '#121212',
+              elevated: '#18181B',
+              border: '#27272A',
+            },
+          },
         },
       },
     };
   </script>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-indigo-600 selection:text-white">
+<body class="bg-black text-white font-sans antialiased selection:bg-fuchsia-500 selection:text-white">
 
   <!-- 1. BARRA DE NAVEGACIÓN SUPERIOR -->
-  <header class="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-md border-b border-slate-200/70">
+  <header class="sticky top-0 z-50 w-full bg-black/80 backdrop-blur-md border-b border-zinc-800/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-16 md:h-20">
         <!-- Logotipo -->
         <a href="#" class="flex items-center gap-2.5 group">
-          <div class="w-9 h-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white shadow-md shadow-indigo-600/20 group-hover:bg-indigo-700 transition">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-rose-500 via-fuchsia-500 to-cyan-400 flex items-center justify-center text-white shadow-md shadow-fuchsia-500/25 group-hover:brightness-110 transition">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
             </svg>
           </div>
-          <span class="font-bold text-xl tracking-tight text-slate-900">Nova<span class="text-indigo-600">Flow</span></span>
+          <span class="font-bold text-xl tracking-tight text-white">Nova<span class="bg-gradient-to-r from-rose-400 via-fuchsia-400 to-cyan-400 bg-clip-text text-transparent">Flow</span></span>
         </a>
 
         <!-- Enlaces de navegación (Escritorio) -->
         <nav class="hidden md:flex items-center gap-8">
-          <a href="#caracteristicas" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">Características</a>
-          <a href="#metricas" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">Resultados</a>
-          <a href="#contacto" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">Contacto</a>
+          <a href="#caracteristicas" class="text-sm font-medium text-zinc-400 hover:text-cyan-400 transition">Características</a>
+          <a href="#metricas" class="text-sm font-medium text-zinc-400 hover:text-fuchsia-400 transition">Resultados</a>
+          <a href="#contacto" class="text-sm font-medium text-zinc-400 hover:text-rose-400 transition">Contacto</a>
         </nav>
 
         <!-- Botón CTA y Menú Móvil -->
         <div class="flex items-center gap-3">
-          <a href="#contacto" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-indigo-600 rounded-xl hover:bg-indigo-700 shadow-sm shadow-indigo-600/20 transition">
+          <a href="#contacto" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-rose-500 via-fuchsia-500 to-cyan-500 rounded-xl hover:brightness-110 shadow-sm shadow-fuchsia-500/25 transition">
             Comenzar gratis
           </a>
           <!-- Botón menú hamburguesa móvil -->
-          <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="md:hidden p-2.5 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition">
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="md:hidden p-2.5 rounded-xl text-zinc-400 hover:text-white hover:bg-zinc-900 transition">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
             </svg>
@@ -61,12 +68,12 @@
     </div>
 
     <!-- Menú desplegable móvil -->
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-5 space-y-2">
-      <a href="#caracteristicas" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-indigo-600">Características</a>
-      <a href="#metricas" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-indigo-600">Resultados</a>
-      <a href="#contacto" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-indigo-600">Contacto</a>
+    <div id="mobile-menu" class="hidden md:hidden bg-surface border-b border-zinc-800 px-4 pt-2 pb-5 space-y-2">
+      <a href="#caracteristicas" class="block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-300 hover:bg-zinc-900 hover:text-cyan-400">Características</a>
+      <a href="#metricas" class="block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-300 hover:bg-zinc-900 hover:text-fuchsia-400">Resultados</a>
+      <a href="#contacto" class="block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-300 hover:bg-zinc-900 hover:text-rose-400">Contacto</a>
       <div class="pt-2">
-        <a href="#contacto" class="block w-full text-center px-5 py-3 text-sm font-semibold text-white bg-indigo-600 rounded-xl hover:bg-indigo-700 transition">
+        <a href="#contacto" class="block w-full text-center px-5 py-3 text-sm font-semibold text-white bg-gradient-to-r from-rose-500 via-fuchsia-500 to-cyan-500 rounded-xl hover:brightness-110 transition">
           Comenzar gratis
         </a>
       </div>
@@ -76,41 +83,42 @@
   <main>
     <!-- 2. SECCIÓN HERO PRINCIPAL -->
     <section class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
-      <!-- Decoración sutil de fondo -->
-      <div class="absolute inset-0 -z-10 bg-[radial-gradient(45rem_35rem_at_top,theme(colors.indigo.100),transparent)] opacity-70"></div>
+      <!-- Decoración sutil de fondo iridiscente (Magenta + Cian sobre negro) -->
+      <div class="absolute inset-0 -z-10 bg-[radial-gradient(45rem_35rem_at_top,rgba(217,70,239,0.22),transparent)]"></div>
+      <div class="absolute inset-0 -z-10 bg-[radial-gradient(35rem_25rem_at_80%_20%,rgba(34,211,238,0.14),transparent)]"></div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           
           <!-- Columna de Texto -->
           <div class="lg:col-span-6 text-center lg:text-left">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-semibold mb-6">
-              <span class="w-2 h-2 rounded-full bg-indigo-600 animate-pulse"></span>
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-fuchsia-500/10 border border-fuchsia-400/30 text-cyan-300 text-xs font-semibold mb-6">
+              <span class="w-2 h-2 rounded-full bg-gradient-to-r from-fuchsia-400 to-cyan-400 animate-pulse"></span>
               Nueva versión 2.0 disponible
             </div>
 
-            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.12]">
-              Escala tus proyectos digitales sin <span class="text-indigo-600">complicaciones</span>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
+              Escala tus proyectos digitales sin <span class="bg-gradient-to-r from-rose-400 via-fuchsia-400 to-cyan-300 bg-clip-text text-transparent">complicaciones</span>
             </h1>
 
-            <p class="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            <p class="mt-6 text-base sm:text-lg text-zinc-400 leading-relaxed max-w-2xl mx-auto lg:mx-0">
               Centraliza tus flujos de trabajo, automatiza tareas repetitivas y colabora con tu equipo en tiempo real desde una interfaz limpia, rápida e intuitiva.
             </p>
 
             <!-- Botones de Acción -->
             <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-              <a href="#contacto" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-base font-semibold text-white bg-indigo-600 rounded-xl hover:bg-indigo-700 shadow-lg shadow-indigo-600/25 transition">
+              <a href="#contacto" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-base font-semibold text-white bg-gradient-to-r from-rose-500 via-fuchsia-500 to-cyan-500 rounded-xl hover:brightness-110 shadow-lg shadow-fuchsia-500/25 transition">
                 Empezar ahora
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>
               </a>
-              <a href="#caracteristicas" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-slate-700 bg-white border border-slate-200 rounded-xl hover:bg-slate-50 hover:border-slate-300 transition">
+              <a href="#caracteristicas" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-zinc-200 bg-surface border border-zinc-800 rounded-xl hover:bg-zinc-900 hover:border-cyan-400/40 transition">
                 Explorar funciones
               </a>
             </div>
 
-            <p class="mt-4 text-xs text-slate-500">
+            <p class="mt-4 text-xs text-zinc-500">
               Sin tarjeta de crédito requerida · Configuración en menos de 2 minutos
             </p>
           </div>
@@ -118,25 +126,28 @@
           <!-- Columna de Tarjeta Visual / Ilustración UI Moderna -->
           <div class="lg:col-span-6">
             <div class="relative mx-auto max-w-lg lg:max-w-none">
-              <div class="rounded-2xl bg-white p-5 sm:p-6 shadow-xl shadow-slate-200/70 border border-slate-200/80">
+              <!-- Halo iridiscente detrás de la tarjeta -->
+              <div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-rose-500/25 via-fuchsia-500/25 to-cyan-400/25 blur-xl -z-10"></div>
+
+              <div class="rounded-2xl bg-surface p-5 sm:p-6 shadow-2xl shadow-black border border-zinc-800">
                 <!-- Barra superior tipo ventana -->
-                <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-100">
+                <div class="flex items-center justify-between pb-4 mb-5 border-b border-zinc-800/80">
                   <div class="flex items-center gap-2">
-                    <span class="w-3 h-3 rounded-full bg-rose-400"></span>
-                    <span class="w-3 h-3 rounded-full bg-amber-400"></span>
-                    <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                    <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                    <span class="w-3 h-3 rounded-full bg-lime-400"></span>
+                    <span class="w-3 h-3 rounded-full bg-cyan-400"></span>
                   </div>
-                  <span class="text-xs font-medium text-slate-400 bg-slate-100 px-3 py-1 rounded-lg">panel.novaflow.app</span>
+                  <span class="text-xs font-medium text-zinc-400 bg-zinc-900 border border-zinc-800 px-3 py-1 rounded-lg">panel.novaflow.app</span>
                 </div>
 
                 <!-- Contenido simulado del panel -->
                 <div class="space-y-4">
                   <div class="flex items-center justify-between">
                     <div>
-                      <p class="text-xs font-medium text-slate-500">Rendimiento mensual</p>
-                      <p class="text-2xl font-bold text-slate-900 mt-0.5">+148.5%</p>
+                      <p class="text-xs font-medium text-zinc-400">Rendimiento mensual</p>
+                      <p class="text-2xl font-bold text-white mt-0.5">+148.5%</p>
                     </div>
-                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-50 text-emerald-700">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-cyan-400/15 text-cyan-300 border border-cyan-400/25">
                       <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18" />
                       </svg>
@@ -144,39 +155,39 @@
                     </span>
                   </div>
 
-                  <!-- Barras visuales estilizadas -->
-                  <div class="grid grid-cols-6 gap-2.5 items-end h-32 pt-4 px-2 bg-slate-50 rounded-xl border border-slate-100">
-                    <div class="bg-indigo-200 rounded-t-lg h-12"></div>
-                    <div class="bg-indigo-300 rounded-t-lg h-16"></div>
-                    <div class="bg-indigo-400 rounded-t-lg h-14"></div>
-                    <div class="bg-indigo-500 rounded-t-lg h-20"></div>
-                    <div class="bg-indigo-500 rounded-t-lg h-24"></div>
-                    <div class="bg-indigo-600 rounded-t-lg h-28"></div>
+                  <!-- Barras visuales estilizadas con degradado iridiscente -->
+                  <div class="grid grid-cols-6 gap-2.5 items-end h-32 pt-4 px-2 bg-black/60 rounded-xl border border-zinc-800/80">
+                    <div class="bg-rose-500/35 rounded-t-lg h-12"></div>
+                    <div class="bg-fuchsia-500/45 rounded-t-lg h-16"></div>
+                    <div class="bg-fuchsia-400/60 rounded-t-lg h-14"></div>
+                    <div class="bg-cyan-400/65 rounded-t-lg h-20"></div>
+                    <div class="bg-lime-400/80 rounded-t-lg h-24"></div>
+                    <div class="bg-gradient-to-t from-rose-500 via-fuchsia-500 to-cyan-400 rounded-t-lg h-28 shadow-sm shadow-fuchsia-500/40"></div>
                   </div>
 
-                  <!-- Mini tarjetas de estado -->
+                  <!-- Mini tarjetas de estado (Cian neón + Lima/Magenta neón) -->
                   <div class="grid grid-cols-2 gap-3 pt-1">
-                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 flex items-center gap-3">
-                      <div class="w-9 h-9 rounded-lg bg-indigo-100 text-indigo-600 flex items-center justify-center shrink-0">
+                    <div class="p-3.5 rounded-xl bg-zinc-900/90 border border-zinc-800 flex items-center gap-3">
+                      <div class="w-9 h-9 rounded-lg bg-cyan-400/15 text-cyan-300 flex items-center justify-center shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                           <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                         </svg>
                       </div>
                       <div>
-                        <p class="text-xs text-slate-500">Tareas listas</p>
-                        <p class="text-sm font-bold text-slate-900">1,284</p>
+                        <p class="text-xs text-zinc-400">Tareas listas</p>
+                        <p class="text-sm font-bold text-white">1,284</p>
                       </div>
                     </div>
 
-                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 flex items-center gap-3">
-                      <div class="w-9 h-9 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                    <div class="p-3.5 rounded-xl bg-zinc-900/90 border border-zinc-800 flex items-center gap-3">
+                      <div class="w-9 h-9 rounded-lg bg-fuchsia-500/15 text-fuchsia-300 flex items-center justify-center shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                           <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                         </svg>
                       </div>
                       <div>
-                        <p class="text-xs text-slate-500">Tiempo ahorrado</p>
-                        <p class="text-sm font-bold text-slate-900">18h / sem</p>
+                        <p class="text-xs text-zinc-400">Tiempo ahorrado</p>
+                        <p class="text-sm font-bold text-white">18h / sem</p>
                       </div>
                     </div>
                   </div>
@@ -190,55 +201,55 @@
     </section>
 
     <!-- 3. SECCIÓN DE CARACTERÍSTICAS (3 TARJETAS EN GRID) -->
-    <section id="caracteristicas" class="py-20 bg-white border-y border-slate-200/70">
+    <section id="caracteristicas" class="py-20 bg-surface border-y border-zinc-800/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-14">
-          <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Características clave</span>
-          <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+          <span class="text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-fuchsia-400 to-cyan-400 bg-clip-text text-transparent">Características clave</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-white tracking-tight">
             Todo lo que necesitas en un solo lugar
           </h2>
-          <p class="mt-4 text-base text-slate-600">
+          <p class="mt-4 text-base text-zinc-400">
             Herramientas diseñadas para eliminar fricciones y mantener a tu equipo enfocado en lo que realmente importa.
           </p>
         </div>
 
         <!-- Grid de 3 tarjetas -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <!-- Tarjeta 1 -->
-          <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-indigo-200 hover:shadow-lg hover:shadow-slate-200/50 transition">
-            <div class="w-12 h-12 rounded-xl bg-indigo-600 text-white flex items-center justify-center mb-5 shadow-md shadow-indigo-600/20">
+          <!-- Tarjeta 1 (Acento Rojo / Magenta Neón) -->
+          <div class="p-7 rounded-2xl bg-black border border-zinc-800 hover:border-fuchsia-500/40 hover:shadow-lg hover:shadow-fuchsia-500/10 transition">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-rose-500 to-fuchsia-600 text-white flex items-center justify-center mb-5 shadow-md shadow-rose-500/20">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
               </svg>
             </div>
-            <h3 class="text-xl font-bold text-slate-900 mb-2.5">Velocidad instantánea</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
+            <h3 class="text-xl font-bold text-white mb-2.5">Velocidad instantánea</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
               Arquitectura optimizada para tiempos de carga mínimos. Navega entre proyectos, reportes y tareas sin esperas innecesarias.
             </p>
           </div>
 
-          <!-- Tarjeta 2 -->
-          <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-indigo-200 hover:shadow-lg hover:shadow-slate-200/50 transition">
-            <div class="w-12 h-12 rounded-xl bg-indigo-600 text-white flex items-center justify-center mb-5 shadow-md shadow-indigo-600/20">
+          <!-- Tarjeta 2 (Acento Cian / Azul Eléctrico) -->
+          <div class="p-7 rounded-2xl bg-black border border-zinc-800 hover:border-cyan-400/40 hover:shadow-lg hover:shadow-cyan-400/10 transition">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-cyan-400 to-blue-600 text-white flex items-center justify-center mb-5 shadow-md shadow-cyan-400/20">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
               </svg>
             </div>
-            <h3 class="text-xl font-bold text-slate-900 mb-2.5">Seguridad empresarial</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
+            <h3 class="text-xl font-bold text-white mb-2.5">Seguridad empresarial</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
               Tus datos están protegidos con cifrado de extremo a extremo, copias de seguridad automáticas y control granular de permisos.
             </p>
           </div>
 
-          <!-- Tarjeta 3 -->
-          <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-indigo-200 hover:shadow-lg hover:shadow-slate-200/50 transition">
-            <div class="w-12 h-12 rounded-xl bg-indigo-600 text-white flex items-center justify-center mb-5 shadow-md shadow-indigo-600/20">
+          <!-- Tarjeta 3 (Acento Lima / Cian Brillante) -->
+          <div class="p-7 rounded-2xl bg-black border border-zinc-800 hover:border-lime-400/40 hover:shadow-lg hover:shadow-lime-400/10 transition">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-lime-400 to-cyan-500 text-zinc-950 flex items-center justify-center mb-5 shadow-md shadow-lime-400/20">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
               </svg>
             </div>
-            <h3 class="text-xl font-bold text-slate-900 mb-2.5">Colaboración fluida</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
+            <h3 class="text-xl font-bold text-white mb-2.5">Colaboración fluida</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
               Comenta, asigna responsables y recibe notificaciones inteligentes en tiempo real para mantener a todo tu equipo sincronizado.
             </p>
           </div>
@@ -247,47 +258,47 @@
     </section>
 
     <!-- 4. SECCIÓN DE MÉTRICAS RÁPIDAS Y PRUEBA SOCIAL -->
-    <section id="metricas" class="py-20 bg-slate-50">
+    <section id="metricas" class="py-20 bg-black">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Métricas -->
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 text-center">
-          <div class="p-6 rounded-2xl bg-white border border-slate-200/70 shadow-sm">
-            <p class="text-3xl sm:text-4xl font-extrabold text-indigo-600">+15k</p>
-            <p class="mt-1.5 text-sm font-medium text-slate-600">Equipos activos</p>
+          <div class="p-6 rounded-2xl bg-surface border border-zinc-800">
+            <p class="text-3xl sm:text-4xl font-extrabold text-rose-400">+15k</p>
+            <p class="mt-1.5 text-sm font-medium text-zinc-400">Equipos activos</p>
           </div>
-          <div class="p-6 rounded-2xl bg-white border border-slate-200/70 shadow-sm">
-            <p class="text-3xl sm:text-4xl font-extrabold text-indigo-600">99.9%</p>
-            <p class="mt-1.5 text-sm font-medium text-slate-600">Disponibilidad garantizada</p>
+          <div class="p-6 rounded-2xl bg-surface border border-zinc-800">
+            <p class="text-3xl sm:text-4xl font-extrabold text-cyan-400">99.9%</p>
+            <p class="mt-1.5 text-sm font-medium text-zinc-400">Disponibilidad garantizada</p>
           </div>
-          <div class="p-6 rounded-2xl bg-white border border-slate-200/70 shadow-sm">
-            <p class="text-3xl sm:text-4xl font-extrabold text-indigo-600">4.9/5</p>
-            <p class="mt-1.5 text-sm font-medium text-slate-600">Valoración de usuarios</p>
+          <div class="p-6 rounded-2xl bg-surface border border-zinc-800">
+            <p class="text-3xl sm:text-4xl font-extrabold text-fuchsia-400">4.9/5</p>
+            <p class="mt-1.5 text-sm font-medium text-zinc-400">Valoración de usuarios</p>
           </div>
-          <div class="p-6 rounded-2xl bg-white border border-slate-200/70 shadow-sm">
-            <p class="text-3xl sm:text-4xl font-extrabold text-indigo-600">24/7</p>
-            <p class="mt-1.5 text-sm font-medium text-slate-600">Soporte especializado</p>
+          <div class="p-6 rounded-2xl bg-surface border border-zinc-800">
+            <p class="text-3xl sm:text-4xl font-extrabold text-lime-400">24/7</p>
+            <p class="mt-1.5 text-sm font-medium text-zinc-400">Soporte especializado</p>
           </div>
         </div>
 
         <!-- Testimonio destacado -->
-        <div class="mt-12 p-8 sm:p-10 rounded-2xl bg-white border border-slate-200/80 shadow-sm max-w-4xl mx-auto text-center">
-          <div class="flex justify-center gap-1 text-amber-400 mb-4">
+        <div class="mt-12 p-8 sm:p-10 rounded-2xl bg-surface border border-zinc-800 max-w-4xl mx-auto text-center">
+          <div class="flex justify-center gap-1 text-lime-400 mb-4">
             <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
             <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
             <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
             <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
             <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
           </div>
-          <blockquote class="text-lg sm:text-xl font-medium text-slate-800 leading-relaxed">
+          <blockquote class="text-lg sm:text-xl font-medium text-zinc-200 leading-relaxed">
             “Desde que adoptamos NovaFlow, redujimos nuestras reuniones de seguimiento a la mitad y entregamos cada proyecto antes de la fecha límite.”
           </blockquote>
           <div class="mt-6 flex items-center justify-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-indigo-100 text-indigo-700 font-bold flex items-center justify-center text-sm">
+            <div class="w-10 h-10 rounded-full bg-fuchsia-500/15 border border-fuchsia-400/30 text-fuchsia-300 font-bold flex items-center justify-center text-sm">
               CM
             </div>
             <div class="text-left">
-              <p class="text-sm font-bold text-slate-900">Carolina Méndez</p>
-              <p class="text-xs text-slate-500">Directora de Operaciones en Estudio Nexo</p>
+              <p class="text-sm font-bold text-white">Carolina Méndez</p>
+              <p class="text-xs text-zinc-400">Directora de Operaciones en Estudio Nexo</p>
             </div>
           </div>
         </div>
@@ -295,18 +306,18 @@
     </section>
 
     <!-- 5. SECCIÓN DE LLAMADA A LA ACCIÓN (CTA) FINAL CON FORMULARIO -->
-    <section id="contacto" class="py-20 bg-white">
+    <section id="contacto" class="py-20 bg-black">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="rounded-3xl bg-slate-900 px-6 py-12 sm:px-12 sm:py-16 text-center relative overflow-hidden shadow-2xl">
-          <!-- Brillo decorativo -->
-          <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-indigo-600/30 blur-3xl"></div>
-          <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-indigo-500/20 blur-3xl"></div>
+        <div class="rounded-3xl bg-gradient-to-br from-[#23071B] via-[#12081E] to-surface border border-fuchsia-500/25 px-6 py-12 sm:px-12 sm:py-16 text-center relative overflow-hidden shadow-2xl">
+          <!-- Brillos decorativos neón (Magenta + Cian) -->
+          <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-fuchsia-600/25 blur-3xl"></div>
+          <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-cyan-400/20 blur-3xl"></div>
 
           <div class="relative z-10 max-w-2xl mx-auto">
             <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
               ¿Listo para transformar tu forma de trabajar?
             </h2>
-            <p class="mt-4 text-base text-slate-300">
+            <p class="mt-4 text-base text-zinc-300">
               Únete hoy mismo y recibe acceso inmediato a nuestra plataforma junto con una guía rápida de inicio.
             </p>
 
@@ -318,22 +329,22 @@
                 type="email"
                 required
                 placeholder="tu@empresa.com"
-                class="w-full px-4 py-3.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent text-sm"
+                class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-transparent text-sm"
               />
               <button
                 type="submit"
-                class="w-full sm:w-auto shrink-0 px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm shadow-lg shadow-indigo-600/30 transition cursor-pointer"
+                class="w-full sm:w-auto shrink-0 px-6 py-3.5 rounded-xl bg-gradient-to-r from-rose-500 to-fuchsia-600 hover:brightness-110 text-white font-semibold text-sm shadow-lg shadow-rose-500/25 transition cursor-pointer"
               >
                 Solicitar acceso
               </button>
             </form>
 
             <!-- Mensaje de confirmación (reemplaza alert) -->
-            <div id="form-feedback" class="hidden mt-4 p-3 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-sm max-w-md mx-auto">
+            <div id="form-feedback" class="hidden mt-4 p-3 rounded-xl bg-cyan-400/15 border border-cyan-400/30 text-cyan-200 text-sm max-w-md mx-auto">
               ¡Gracias por registrarte! Te hemos enviado los detalles a tu correo.
             </div>
 
-            <p class="mt-4 text-xs text-slate-400">
+            <p class="mt-4 text-xs text-zinc-400">
               Respetamos tu privacidad. Sin spam, cancela cuando quieras.
             </p>
           </div>
@@ -343,26 +354,26 @@
   </main>
 
   <!-- 6. PIE DE PÁGINA (FOOTER) MINIMALISTA -->
-  <footer class="bg-slate-50 border-t border-slate-200/80 py-10">
+  <footer class="bg-black border-t border-zinc-800/80 py-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
       <!-- Marca y Copyright -->
       <div class="flex items-center gap-2.5">
-        <div class="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center text-white">
+        <div class="w-7 h-7 rounded-lg bg-gradient-to-br from-rose-500 via-fuchsia-500 to-cyan-400 flex items-center justify-center text-white">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
           </svg>
         </div>
-        <span class="text-sm font-semibold text-slate-900">NovaFlow</span>
-        <span class="text-slate-300">|</span>
-        <p class="text-xs text-slate-500">© 2026 Todos los derechos reservados.</p>
+        <span class="text-sm font-semibold text-white">NovaFlow</span>
+        <span class="text-zinc-700">|</span>
+        <p class="text-xs text-zinc-500">© 2026 Todos los derechos reservados.</p>
       </div>
 
       <!-- Enlaces del pie de página -->
-      <div class="flex flex-wrap items-center justify-center gap-6 text-xs font-medium text-slate-500">
-        <a href="#caracteristicas" class="hover:text-indigo-600 transition">Características</a>
-        <a href="#metricas" class="hover:text-indigo-600 transition">Resultados</a>
-        <a href="#contacto" class="hover:text-indigo-600 transition">Privacidad</a>
-        <a href="#contacto" class="hover:text-indigo-600 transition">Términos</a>
+      <div class="flex flex-wrap items-center justify-center gap-6 text-xs font-medium text-zinc-400">
+        <a href="#caracteristicas" class="hover:text-cyan-400 transition">Características</a>
+        <a href="#metricas" class="hover:text-fuchsia-400 transition">Resultados</a>
+        <a href="#contacto" class="hover:text-rose-400 transition">Privacidad</a>
+        <a href="#contacto" class="hover:text-lime-400 transition">Términos</a>
       </div>
     </div>
   </footer>
