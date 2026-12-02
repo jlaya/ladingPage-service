@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ImpulsaTuMarca — Soluciones Digitales Modernas</title>
+  <title>te lo dice sebas la voz del llano — Publicidad, Serenatas y Shows en Vivo</title>
   <!-- Tailwind CSS vía CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Fuente Inter desde Google Fonts -->
@@ -28,34 +28,108 @@
       },
     };
   </script>
+  <style>
+    @keyframes auroraFloat {
+      0%, 100% {
+        transform: translate3d(0px, 0px, 0) scale(1);
+        opacity: 0.72;
+      }
+      50% {
+        transform: translate3d(28px, -18px, 0) scale(1.08);
+        opacity: 0.95;
+      }
+    }
+
+    @keyframes auroraFloatAlt {
+      0%, 100% {
+        transform: translate3d(0px, 0px, 0) scale(1);
+        opacity: 0.65;
+      }
+      50% {
+        transform: translate3d(-26px, 20px, 0) scale(1.06);
+        opacity: 0.9;
+      }
+    }
+
+    @keyframes goldRingSpin {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes goldShimmer {
+      0%, 100% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+    }
+
+    .animate-aurora-slow {
+      animation: auroraFloat 9s ease-in-out infinite;
+    }
+
+    .animate-aurora-reverse {
+      animation: auroraFloatAlt 11s ease-in-out infinite;
+    }
+
+    .animate-gold-ring {
+      animation: goldRingSpin 8s linear infinite;
+    }
+
+    .animate-gold-shimmer {
+      background-size: 200% 200%;
+      animation: goldShimmer 5s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-aurora-slow,
+      .animate-aurora-reverse,
+      .animate-gold-ring,
+      .animate-gold-shimmer {
+        animation: none !important;
+      }
+    }
+  </style>
 </head>
-<body class="bg-black text-white font-sans antialiased selection:bg-fuchsia-500 selection:text-white">
+<body class="bg-black text-white font-sans antialiased selection:bg-amber-500 selection:text-zinc-950">
 
   <!-- 1. BARRA DE NAVEGACIÓN SUPERIOR -->
   <header class="sticky top-0 z-50 w-full bg-black/80 backdrop-blur-md border-b border-zinc-800/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-16 md:h-20">
-        <!-- Logotipo -->
+        <!-- Logotipo con Avatar -->
         <a href="#" class="flex items-center gap-2.5 group">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-rose-500 via-fuchsia-500 to-cyan-400 flex items-center justify-center text-white shadow-md shadow-fuchsia-500/25 group-hover:brightness-110 transition">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-            </svg>
-          </div>
-          <span class="font-bold text-xl tracking-tight text-white">Nova<span class="bg-gradient-to-r from-rose-400 via-fuchsia-400 to-cyan-400 bg-clip-text text-transparent">Flow</span></span>
+          <img
+            src="./avatar-sebas.jpg"
+            alt="Sebas la voz del llano"
+            class="w-10 h-10 rounded-full object-cover ring-2 ring-amber-400/70 shadow-md shadow-amber-500/25 group-hover:brightness-110 transition shrink-0 bg-zinc-900"
+          />
+          <span class="font-bold text-sm sm:text-base lg:text-lg tracking-tight bg-gradient-to-r from-amber-200 via-orange-400 to-yellow-300 bg-clip-text text-transparent animate-gold-shimmer">
+            te lo dice sebas la voz del llano
+          </span>
         </a>
 
         <!-- Enlaces de navegación (Escritorio) -->
         <nav class="hidden md:flex items-center gap-8">
-          <a href="#caracteristicas" class="text-sm font-medium text-zinc-400 hover:text-cyan-400 transition">Características</a>
-          <a href="#metricas" class="text-sm font-medium text-zinc-400 hover:text-fuchsia-400 transition">Resultados</a>
-          <a href="#contacto" class="text-sm font-medium text-zinc-400 hover:text-rose-400 transition">Contacto</a>
+          <a href="#servicios" class="text-sm font-medium text-zinc-400 hover:text-amber-300 transition">Servicios</a>
+          <a href="#metricas" class="text-sm font-medium text-zinc-400 hover:text-orange-400 transition">Experiencia</a>
+          <a href="#solicitar" class="text-sm font-medium text-zinc-400 hover:text-yellow-300 transition">Solicitar Servicio</a>
         </nav>
 
-        <!-- Botón CTA y Menú Móvil -->
+        <!-- Botón CTA WhatsApp y Menú Móvil -->
         <div class="flex items-center gap-3">
-          <a href="#contacto" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-rose-500 via-fuchsia-500 to-cyan-500 rounded-xl hover:brightness-110 shadow-sm shadow-fuchsia-500/25 transition">
-            Comenzar gratis
+          <a
+            href="https://wa.me/584128922191?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20sus%20servicios."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-zinc-950 bg-gradient-to-r from-orange-500 via-amber-400 to-yellow-300 rounded-xl hover:brightness-110 shadow-sm shadow-amber-500/25 transition shrink-0 animate-gold-shimmer"
+          >
+            Cotizar por WhatsApp
           </a>
           <!-- Botón menú hamburguesa móvil -->
           <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="md:hidden p-2.5 rounded-xl text-zinc-400 hover:text-white hover:bg-zinc-900 transition">
@@ -69,12 +143,17 @@
 
     <!-- Menú desplegable móvil -->
     <div id="mobile-menu" class="hidden md:hidden bg-surface border-b border-zinc-800 px-4 pt-2 pb-5 space-y-2">
-      <a href="#caracteristicas" class="block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-300 hover:bg-zinc-900 hover:text-cyan-400">Características</a>
-      <a href="#metricas" class="block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-300 hover:bg-zinc-900 hover:text-fuchsia-400">Resultados</a>
-      <a href="#contacto" class="block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-300 hover:bg-zinc-900 hover:text-rose-400">Contacto</a>
+      <a href="#servicios" class="block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-300 hover:bg-zinc-900 hover:text-amber-300">Servicios</a>
+      <a href="#metricas" class="block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-300 hover:bg-zinc-900 hover:text-orange-400">Experiencia</a>
+      <a href="#solicitar" class="block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-300 hover:bg-zinc-900 hover:text-yellow-300">Solicitar Servicio</a>
       <div class="pt-2">
-        <a href="#contacto" class="block w-full text-center px-5 py-3 text-sm font-semibold text-white bg-gradient-to-r from-rose-500 via-fuchsia-500 to-cyan-500 rounded-xl hover:brightness-110 transition">
-          Comenzar gratis
+        <a
+          href="https://wa.me/584128922191?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20sus%20servicios."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="block w-full text-center px-5 py-3 text-sm font-semibold text-zinc-950 bg-gradient-to-r from-orange-500 via-amber-400 to-yellow-300 rounded-xl hover:brightness-110 transition"
+        >
+          Cotizar por WhatsApp
         </a>
       </div>
     </div>
@@ -83,111 +162,113 @@
   <main>
     <!-- 2. SECCIÓN HERO PRINCIPAL -->
     <section class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
-      <!-- Decoración sutil de fondo iridiscente (Magenta + Cian sobre negro) -->
-      <div class="absolute inset-0 -z-10 bg-[radial-gradient(45rem_35rem_at_top,rgba(217,70,239,0.22),transparent)]"></div>
-      <div class="absolute inset-0 -z-10 bg-[radial-gradient(35rem_25rem_at_80%_20%,rgba(34,211,238,0.14),transparent)]"></div>
+      <!-- Movimiento ambiental Naranja + Dorado -->
+      <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 -z-10 w-[44rem] h-[28rem] rounded-full bg-gradient-to-r from-orange-500/25 via-amber-400/20 to-yellow-300/15 blur-3xl animate-aurora-slow"></div>
+      <div class="pointer-events-none absolute top-10 right-[10%] -z-10 w-[26rem] h-[22rem] rounded-full bg-gradient-to-br from-amber-500/20 via-orange-600/15 to-transparent blur-3xl animate-aurora-reverse"></div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           
           <!-- Columna de Texto -->
           <div class="lg:col-span-6 text-center lg:text-left">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-fuchsia-500/10 border border-fuchsia-400/30 text-cyan-300 text-xs font-semibold mb-6">
-              <span class="w-2 h-2 rounded-full bg-gradient-to-r from-fuchsia-400 to-cyan-400 animate-pulse"></span>
-              Nueva versión 2.0 disponible
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs font-semibold mb-6">
+              <span class="w-2 h-2 rounded-full bg-gradient-to-r from-orange-400 to-yellow-300 animate-ping"></span>
+              Atención directa e inmediata por WhatsApp
             </div>
 
             <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
-              Escala tus proyectos digitales sin <span class="bg-gradient-to-r from-rose-400 via-fuchsia-400 to-cyan-300 bg-clip-text text-transparent">complicaciones</span>
+              Haz brillar tu marca y tus momentos <span class="bg-gradient-to-r from-orange-400 via-amber-300 to-yellow-200 bg-clip-text text-transparent animate-gold-shimmer">especiales</span>
             </h1>
 
             <p class="mt-6 text-base sm:text-lg text-zinc-400 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              Centraliza tus flujos de trabajo, automatiza tareas repetitivas y colabora con tu equipo en tiempo real desde una interfaz limpia, rápida e intuitiva.
+              Conectamos emociones y negocios a través de campañas de publicidad de alto impacto, serenatas inolvidables y shows en vivo diseñados a tu medida.
             </p>
 
             <!-- Botones de Acción -->
             <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-              <a href="#contacto" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-base font-semibold text-white bg-gradient-to-r from-rose-500 via-fuchsia-500 to-cyan-500 rounded-xl hover:brightness-110 shadow-lg shadow-fuchsia-500/25 transition">
-                Empezar ahora
+              <a href="#solicitar" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-base font-semibold text-zinc-950 bg-gradient-to-r from-orange-500 via-amber-400 to-yellow-300 rounded-xl hover:brightness-110 shadow-lg shadow-amber-500/25 transition animate-gold-shimmer">
+                Solicitar un servicio
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>
               </a>
-              <a href="#caracteristicas" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-zinc-200 bg-surface border border-zinc-800 rounded-xl hover:bg-zinc-900 hover:border-cyan-400/40 transition">
-                Explorar funciones
+              <a href="#servicios" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-zinc-200 bg-surface border border-zinc-800 rounded-xl hover:bg-zinc-900 hover:border-amber-400/40 transition">
+                Ver servicios
               </a>
             </div>
 
             <p class="mt-4 text-xs text-zinc-500">
-              Sin tarjeta de crédito requerida · Configuración en menos de 2 minutos
+              Respuesta rápida · Presupuestos personalizados al instante
             </p>
           </div>
 
-          <!-- Columna de Tarjeta Visual / Ilustración UI Moderna -->
+          <!-- Columna de Tarjeta Visual con el Avatar de Sebas -->
           <div class="lg:col-span-6">
             <div class="relative mx-auto max-w-lg lg:max-w-none">
-              <!-- Halo iridiscente detrás de la tarjeta -->
-              <div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-rose-500/25 via-fuchsia-500/25 to-cyan-400/25 blur-xl -z-10"></div>
+              <div class="pointer-events-none absolute -inset-1.5 rounded-2xl bg-gradient-to-r from-orange-500/30 via-amber-400/30 to-yellow-300/25 blur-xl -z-10 animate-aurora-slow"></div>
 
-              <div class="rounded-2xl bg-surface p-5 sm:p-6 shadow-2xl shadow-black border border-zinc-800">
-                <!-- Barra superior tipo ventana -->
-                <div class="flex items-center justify-between pb-4 mb-5 border-b border-zinc-800/80">
-                  <div class="flex items-center gap-2">
-                    <span class="w-3 h-3 rounded-full bg-rose-500"></span>
-                    <span class="w-3 h-3 rounded-full bg-lime-400"></span>
-                    <span class="w-3 h-3 rounded-full bg-cyan-400"></span>
+              <div class="rounded-2xl bg-surface p-5 sm:p-6 shadow-2xl shadow-black border border-amber-500/20">
+                <!-- Tarjeta con Avatar y anillo dorado en movimiento -->
+                <div class="flex flex-col sm:flex-row items-center gap-6 pb-6 mb-6 border-b border-zinc-800/80">
+                  <div class="relative w-28 h-28 flex items-center justify-center shrink-0">
+                    <div class="absolute inset-0 rounded-full bg-[conic-gradient(from_0deg,#f97316,#fbbf24,#fef08a,#ea580c,#f97316)] animate-gold-ring shadow-lg shadow-amber-500/30"></div>
+                    <img
+                      src="./avatar-sebas.jpg"
+                      alt="Sebastián Sebas — La voz del llano"
+                      class="relative z-10 w-[104px] h-[104px] rounded-full object-cover bg-zinc-900"
+                    />
                   </div>
-                  <span class="text-xs font-medium text-zinc-400 bg-zinc-900 border border-zinc-800 px-3 py-1 rounded-lg">panel.novaflow.app</span>
+                  <div class="text-center sm:text-left">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-amber-500/15 border border-amber-400/30 text-amber-300 mb-1.5">
+                      Talento y Producción
+                    </span>
+                    <h2 class="text-xl font-extrabold text-white">Sebastián "Sebas"</h2>
+                    <p class="text-xs text-amber-200/90 font-medium bg-zinc-900 border border-amber-500/20 px-3 py-1 rounded-lg inline-block mt-1">
+                      La voz del llano
+                    </p>
+                  </div>
                 </div>
 
-                <!-- Contenido simulado del panel -->
-                <div class="space-y-4">
-                  <div class="flex items-center justify-between">
-                    <div>
-                      <p class="text-xs font-medium text-zinc-400">Rendimiento mensual</p>
-                      <p class="text-2xl font-bold text-white mt-0.5">+148.5%</p>
-                    </div>
-                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-cyan-400/15 text-cyan-300 border border-cyan-400/25">
-                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18" />
-                      </svg>
-                      24.3%
-                    </span>
-                  </div>
-
-                  <!-- Barras visuales estilizadas con degradado iridiscente -->
-                  <div class="grid grid-cols-6 gap-2.5 items-end h-32 pt-4 px-2 bg-black/60 rounded-xl border border-zinc-800/80">
-                    <div class="bg-rose-500/35 rounded-t-lg h-12"></div>
-                    <div class="bg-fuchsia-500/45 rounded-t-lg h-16"></div>
-                    <div class="bg-fuchsia-400/60 rounded-t-lg h-14"></div>
-                    <div class="bg-cyan-400/65 rounded-t-lg h-20"></div>
-                    <div class="bg-lime-400/80 rounded-t-lg h-24"></div>
-                    <div class="bg-gradient-to-t from-rose-500 via-fuchsia-500 to-cyan-400 rounded-t-lg h-28 shadow-sm shadow-fuchsia-500/40"></div>
-                  </div>
-
-                  <!-- Mini tarjetas de estado (Cian neón + Lima/Magenta neón) -->
-                  <div class="grid grid-cols-2 gap-3 pt-1">
-                    <div class="p-3.5 rounded-xl bg-zinc-900/90 border border-zinc-800 flex items-center gap-3">
-                      <div class="w-9 h-9 rounded-lg bg-cyan-400/15 text-cyan-300 flex items-center justify-center shrink-0">
+                <!-- Lista rápida de los 3 ejes principales -->
+                <div class="space-y-3">
+                  <div class="p-3 sm:p-4 rounded-xl bg-zinc-900/90 border border-zinc-800 hover:border-orange-400/40 transition flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                      <div class="w-10 h-10 rounded-lg bg-orange-500/15 text-orange-400 flex items-center justify-center shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                          <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
                         </svg>
                       </div>
                       <div>
-                        <p class="text-xs text-zinc-400">Tareas listas</p>
-                        <p class="text-sm font-bold text-white">1,284</p>
+                        <p class="text-sm font-bold text-white">Publicidad Virtual & Presencial</p>
+                        <p class="text-xs text-zinc-400">Visibilidad en redes, activaciones y promoción</p>
                       </div>
                     </div>
+                  </div>
 
-                    <div class="p-3.5 rounded-xl bg-zinc-900/90 border border-zinc-800 flex items-center gap-3">
-                      <div class="w-9 h-9 rounded-lg bg-fuchsia-500/15 text-fuchsia-300 flex items-center justify-center shrink-0">
+                  <div class="p-3 sm:p-4 rounded-xl bg-zinc-900/90 border border-zinc-800 hover:border-amber-400/40 transition flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                      <div class="w-10 h-10 rounded-lg bg-amber-400/15 text-amber-300 flex items-center justify-center shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                          <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
                         </svg>
                       </div>
                       <div>
-                        <p class="text-xs text-zinc-400">Tiempo ahorrado</p>
-                        <p class="text-sm font-bold text-white">18h / sem</p>
+                        <p class="text-sm font-bold text-white">Serenatas & Dedicatorias</p>
+                        <p class="text-xs text-zinc-400">Sorpresas musicales personalizadas y emotivas</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="p-3 sm:p-4 rounded-xl bg-zinc-900/90 border border-zinc-800 hover:border-yellow-300/40 transition flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                      <div class="w-10 h-10 rounded-lg bg-yellow-300/15 text-yellow-200 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                        </svg>
+                      </div>
+                      <div>
+                        <p class="text-sm font-bold text-white">Shows en Vivo & Eventos</p>
+                        <p class="text-xs text-zinc-400">Espectáculos, animación y entretenimiento total</p>
                       </div>
                     </div>
                   </div>
@@ -200,89 +281,127 @@
       </div>
     </section>
 
-    <!-- 3. SECCIÓN DE CARACTERÍSTICAS (3 TARJETAS EN GRID) -->
-    <section id="caracteristicas" class="py-20 bg-surface border-y border-zinc-800/80">
+    <!-- 3. SECCIÓN DE SERVICIOS -->
+    <section id="servicios" class="py-20 bg-surface border-y border-zinc-800/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-14">
-          <span class="text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-fuchsia-400 to-cyan-400 bg-clip-text text-transparent">Características clave</span>
+          <span class="text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-orange-400 via-amber-300 to-yellow-200 bg-clip-text text-transparent">Nuestros Servicios</span>
           <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-white tracking-tight">
-            Todo lo que necesitas en un solo lugar
+            Elige la experiencia que necesitas
           </h2>
           <p class="mt-4 text-base text-zinc-400">
-            Herramientas diseñadas para eliminar fricciones y mantener a tu equipo enfocado en lo que realmente importa.
+            Selecciona cualquiera de nuestras modalidades para iniciar tu solicitud directamente por WhatsApp.
           </p>
         </div>
 
         <!-- Grid de 3 tarjetas -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <!-- Tarjeta 1 (Acento Rojo / Magenta Neón) -->
-          <div class="p-7 rounded-2xl bg-black border border-zinc-800 hover:border-fuchsia-500/40 hover:shadow-lg hover:shadow-fuchsia-500/10 transition">
-            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-rose-500 to-fuchsia-600 text-white flex items-center justify-center mb-5 shadow-md shadow-rose-500/20">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
+          
+          <!-- Servicio 1: Publicidad Virtual & Presencial -->
+          <div class="flex flex-col justify-between p-7 rounded-2xl bg-black border border-zinc-800 hover:border-orange-400/50 hover:shadow-lg hover:shadow-orange-500/10 transition">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500 to-amber-500 text-zinc-950 flex items-center justify-center mb-5 shadow-md shadow-orange-500/20">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-2.5">Publicidad Virtual & Presencial</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed mb-6">
+                Impulsa el alcance de tu negocio con menciones estratégicas, contenido promocional en redes sociales y presencia activa en puntos clave o eventos comerciales.
+              </p>
             </div>
-            <h3 class="text-xl font-bold text-white mb-2.5">Velocidad instantánea</h3>
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              Arquitectura optimizada para tiempos de carga mínimos. Navega entre proyectos, reportes y tareas sin esperas innecesarias.
-            </p>
+            <button
+              type="button"
+              onclick="solicitarPorWhatsapp('Publicidad Virtual & Presencial')"
+              class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-zinc-900 hover:bg-gradient-to-r hover:from-orange-500 hover:to-amber-400 hover:text-zinc-950 border border-zinc-700 hover:border-transparent text-white font-semibold text-sm transition cursor-pointer"
+            >
+              Solicitar por WhatsApp
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </button>
           </div>
 
-          <!-- Tarjeta 2 (Acento Cian / Azul Eléctrico) -->
-          <div class="p-7 rounded-2xl bg-black border border-zinc-800 hover:border-cyan-400/40 hover:shadow-lg hover:shadow-cyan-400/10 transition">
-            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-cyan-400 to-blue-600 text-white flex items-center justify-center mb-5 shadow-md shadow-cyan-400/20">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
-              </svg>
+          <!-- Servicio 2: Serenatas & Dedicatorias -->
+          <div class="flex flex-col justify-between p-7 rounded-2xl bg-black border border-zinc-800 hover:border-amber-400/50 hover:shadow-lg hover:shadow-amber-500/10 transition">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-400 to-yellow-300 text-zinc-950 flex items-center justify-center mb-5 shadow-md shadow-amber-400/20">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-2.5">Serenatas & Dedicatorias</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed mb-6">
+                Regala un detalle único en cumpleaños, aniversarios o fechas especiales. Interpretaciones personalizadas y dedicatorias cargadas de emoción a domicilio o a distancia.
+              </p>
             </div>
-            <h3 class="text-xl font-bold text-white mb-2.5">Seguridad empresarial</h3>
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              Tus datos están protegidos con cifrado de extremo a extremo, copias de seguridad automáticas y control granular de permisos.
-            </p>
+            <button
+              type="button"
+              onclick="solicitarPorWhatsapp('Serenatas & Dedicatorias')"
+              class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-zinc-900 hover:bg-gradient-to-r hover:from-amber-400 hover:to-yellow-300 hover:text-zinc-950 border border-zinc-700 hover:border-transparent text-white font-semibold text-sm transition cursor-pointer"
+            >
+              Solicitar por WhatsApp
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </button>
           </div>
 
-          <!-- Tarjeta 3 (Acento Lima / Cian Brillante) -->
-          <div class="p-7 rounded-2xl bg-black border border-zinc-800 hover:border-lime-400/40 hover:shadow-lg hover:shadow-lime-400/10 transition">
-            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-lime-400 to-cyan-500 text-zinc-950 flex items-center justify-center mb-5 shadow-md shadow-lime-400/20">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
-              </svg>
+          <!-- Servicio 3: Shows en Vivo & Eventos -->
+          <div class="flex flex-col justify-between p-7 rounded-2xl bg-black border border-zinc-800 hover:border-yellow-300/50 hover:shadow-lg hover:shadow-yellow-300/10 transition">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-yellow-300 via-amber-400 to-orange-500 text-zinc-950 flex items-center justify-center mb-5 shadow-md shadow-amber-400/20">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-2.5">Shows en Vivo & Eventos</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed mb-6">
+                Espectáculos musicales y animación profesional para celebraciones privadas, eventos corporativos, inauguraciones y fiestas con repertorio adaptado a tu público.
+              </p>
             </div>
-            <h3 class="text-xl font-bold text-white mb-2.5">Colaboración fluida</h3>
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              Comenta, asigna responsables y recibe notificaciones inteligentes en tiempo real para mantener a todo tu equipo sincronizado.
-            </p>
+            <button
+              type="button"
+              onclick="solicitarPorWhatsapp('Shows en Vivo & Eventos')"
+              class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-zinc-900 hover:bg-gradient-to-r hover:from-yellow-300 via-amber-400 to-orange-500 hover:text-zinc-950 border border-zinc-700 hover:border-transparent text-white font-semibold text-sm transition cursor-pointer"
+            >
+              Solicitar por WhatsApp
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </button>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- 4. SECCIÓN DE MÉTRICAS RÁPIDAS Y PRUEBA SOCIAL -->
+    <!-- 4. SECCIÓN DE MÉTRICAS RÁPIDAS Y TESTIMONIO -->
     <section id="metricas" class="py-20 bg-black">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Métricas -->
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 text-center">
-          <div class="p-6 rounded-2xl bg-surface border border-zinc-800">
-            <p class="text-3xl sm:text-4xl font-extrabold text-rose-400">+15k</p>
-            <p class="mt-1.5 text-sm font-medium text-zinc-400">Equipos activos</p>
+          <div class="p-6 rounded-2xl bg-surface border border-zinc-800 hover:border-amber-400/30 transition">
+            <p class="text-3xl sm:text-4xl font-extrabold text-orange-400">+500</p>
+            <p class="mt-1.5 text-sm font-medium text-zinc-400">Eventos y serenatas</p>
           </div>
-          <div class="p-6 rounded-2xl bg-surface border border-zinc-800">
-            <p class="text-3xl sm:text-4xl font-extrabold text-cyan-400">99.9%</p>
-            <p class="mt-1.5 text-sm font-medium text-zinc-400">Disponibilidad garantizada</p>
+          <div class="p-6 rounded-2xl bg-surface border border-zinc-800 hover:border-amber-400/30 transition">
+            <p class="text-3xl sm:text-4xl font-extrabold text-amber-300">100%</p>
+            <p class="mt-1.5 text-sm font-medium text-zinc-400">Atención personalizada</p>
           </div>
-          <div class="p-6 rounded-2xl bg-surface border border-zinc-800">
-            <p class="text-3xl sm:text-4xl font-extrabold text-fuchsia-400">4.9/5</p>
-            <p class="mt-1.5 text-sm font-medium text-zinc-400">Valoración de usuarios</p>
+          <div class="p-6 rounded-2xl bg-surface border border-zinc-800 hover:border-amber-400/30 transition">
+            <p class="text-3xl sm:text-4xl font-extrabold text-yellow-300">4.9/5</p>
+            <p class="mt-1.5 text-sm font-medium text-zinc-400">Clientes satisfechos</p>
           </div>
-          <div class="p-6 rounded-2xl bg-surface border border-zinc-800">
-            <p class="text-3xl sm:text-4xl font-extrabold text-lime-400">24/7</p>
-            <p class="mt-1.5 text-sm font-medium text-zinc-400">Soporte especializado</p>
+          <div class="p-6 rounded-2xl bg-surface border border-zinc-800 hover:border-amber-400/30 transition">
+            <p class="text-3xl sm:text-4xl font-extrabold text-amber-400">Directo</p>
+            <p class="mt-1.5 text-sm font-medium text-zinc-400">Contacto vía WhatsApp</p>
           </div>
         </div>
 
         <!-- Testimonio destacado -->
         <div class="mt-12 p-8 sm:p-10 rounded-2xl bg-surface border border-zinc-800 max-w-4xl mx-auto text-center">
-          <div class="flex justify-center gap-1 text-lime-400 mb-4">
+          <div class="flex justify-center gap-1 text-amber-400 mb-4">
             <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
             <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
             <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
@@ -290,96 +409,138 @@
             <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
           </div>
           <blockquote class="text-lg sm:text-xl font-medium text-zinc-200 leading-relaxed">
-            “Desde que adoptamos NovaFlow, redujimos nuestras reuniones de seguimiento a la mitad y entregamos cada proyecto antes de la fecha límite.”
+            “Contratamos el show en vivo y una campaña de publicidad presencial para nuestro aniversario; el resultado superó todas nuestras expectativas y la coordinación por WhatsApp fue rapidísima.”
           </blockquote>
           <div class="mt-6 flex items-center justify-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-fuchsia-500/15 border border-fuchsia-400/30 text-fuchsia-300 font-bold flex items-center justify-center text-sm">
-              CM
-            </div>
+            <img
+              src="./avatar-sebas.jpg"
+              alt="Sebastián Sebas"
+              class="w-10 h-10 rounded-full object-cover ring-1 ring-amber-400/60 shrink-0 bg-zinc-900"
+            />
             <div class="text-left">
-              <p class="text-sm font-bold text-white">Carolina Méndez</p>
-              <p class="text-xs text-zinc-400">Directora de Operaciones en Estudio Nexo</p>
+              <p class="text-sm font-bold text-white">Sebastián "Sebas"</p>
+              <p class="text-xs text-zinc-400">La voz del llano</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. SECCIÓN DE LLAMADA A LA ACCIÓN (CTA) FINAL CON FORMULARIO -->
-    <section id="contacto" class="py-20 bg-black">
+    <!-- 5. SECCIÓN DE SOLICITUD PERSONALIZADA DIRECTA A WHATSAPP -->
+    <section id="solicitar" class="py-20 bg-black">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="rounded-3xl bg-gradient-to-br from-[#23071B] via-[#12081E] to-surface border border-fuchsia-500/25 px-6 py-12 sm:px-12 sm:py-16 text-center relative overflow-hidden shadow-2xl">
-          <!-- Brillos decorativos neón (Magenta + Cian) -->
-          <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-fuchsia-600/25 blur-3xl"></div>
-          <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-cyan-400/20 blur-3xl"></div>
+        <div class="rounded-3xl bg-gradient-to-br from-[#261105] via-[#170c04] to-surface border border-amber-500/30 px-6 py-12 sm:px-12 sm:py-16 relative overflow-hidden shadow-2xl">
+          <!-- Brillos decorativos en movimiento Naranja + Dorado -->
+          <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-orange-500/25 blur-3xl animate-aurora-slow"></div>
+          <div class="pointer-events-none absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-amber-400/20 blur-3xl animate-aurora-reverse"></div>
 
-          <div class="relative z-10 max-w-2xl mx-auto">
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              ¿Listo para transformar tu forma de trabajar?
-            </h2>
-            <p class="mt-4 text-base text-zinc-300">
-              Únete hoy mismo y recibe acceso inmediato a nuestra plataforma junto con una guía rápida de inicio.
-            </p>
+          <div class="relative z-10 max-w-xl mx-auto">
+            <div class="text-center mb-8">
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                Solicita tu servicio ahora
+              </h2>
+              <p class="mt-3 text-base text-zinc-300">
+                Completa los datos de tu solicitud y te redirigiremos directamente a nuestro WhatsApp con tu mensaje listo para enviar.
+              </p>
+            </div>
 
-            <!-- Formulario de suscripción / contacto -->
-            <form id="cta-form" class="mt-8 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-              <label for="email-input" class="sr-only">Correo electrónico</label>
-              <input
-                id="email-input"
-                type="email"
-                required
-                placeholder="tu@empresa.com"
-                class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-transparent text-sm"
-              />
+            <!-- Formulario conectado a WhatsApp -->
+            <form id="whatsapp-form" class="space-y-4">
+              <div>
+                <label for="client-name" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-1.5">Tu nombre</label>
+                <input
+                  id="client-name"
+                  type="text"
+                  required
+                  placeholder="Ej. María Pérez"
+                  class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-transparent text-sm"
+                />
+              </div>
+
+              <div>
+                <label for="service-select" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-1.5">Servicio a solicitar</label>
+                <select
+                  id="service-select"
+                  required
+                  class="w-full px-4 py-3.5 rounded-xl bg-black/80 border border-zinc-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-transparent text-sm"
+                >
+                  <option value="Publicidad Virtual & Presencial">Publicidad Virtual & Presencial</option>
+                  <option value="Serenatas & Dedicatorias">Serenatas & Dedicatorias</option>
+                  <option value="Shows en Vivo & Eventos">Shows en Vivo & Eventos</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="service-details" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-1.5">Detalles, fecha o ciudad</label>
+                <textarea
+                  id="service-details"
+                  rows="3"
+                  required
+                  placeholder="Cuéntanos qué tienes en mente, fecha estimada o ubicación..."
+                  class="w-full px-4 py-3 rounded-xl bg-black/60 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-transparent text-sm"
+                ></textarea>
+              </div>
+
               <button
                 type="submit"
-                class="w-full sm:w-auto shrink-0 px-6 py-3.5 rounded-xl bg-gradient-to-r from-rose-500 to-fuchsia-600 hover:brightness-110 text-white font-semibold text-sm shadow-lg shadow-rose-500/25 transition cursor-pointer"
+                class="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-gradient-to-r from-orange-500 via-amber-400 to-yellow-300 hover:brightness-110 text-zinc-950 font-bold text-base shadow-lg shadow-amber-500/25 transition cursor-pointer animate-gold-shimmer"
               >
-                Solicitar acceso
+                Enviar solicitud por WhatsApp
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
               </button>
             </form>
 
-            <!-- Mensaje de confirmación (reemplaza alert) -->
-            <div id="form-feedback" class="hidden mt-4 p-3 rounded-xl bg-cyan-400/15 border border-cyan-400/30 text-cyan-200 text-sm max-w-md mx-auto">
-              ¡Gracias por registrarte! Te hemos enviado los detalles a tu correo.
+            <!-- Mensaje de confirmación -->
+            <div id="form-feedback" class="hidden mt-4 p-3.5 rounded-xl bg-amber-400/15 border border-amber-400/30 text-amber-200 text-sm text-center">
+              Abriendo WhatsApp con los datos de tu solicitud...
             </div>
-
-            <p class="mt-4 text-xs text-zinc-400">
-              Respetamos tu privacidad. Sin spam, cancela cuando quieras.
-            </p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a
+    href="https://wa.me/584128922191?text=Hola%2C%20quisiera%20solicitar%20un%20servicio."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp"
+    class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-gradient-to-tr from-emerald-500 to-green-400 text-zinc-950 flex items-center justify-center shadow-lg shadow-emerald-500/30 hover:scale-105 transition"
+  >
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+  </a>
+
   <!-- 6. PIE DE PÁGINA (FOOTER) MINIMALISTA -->
   <footer class="bg-black border-t border-zinc-800/80 py-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-      <!-- Marca y Copyright -->
       <div class="flex items-center gap-2.5">
-        <div class="w-7 h-7 rounded-lg bg-gradient-to-br from-rose-500 via-fuchsia-500 to-cyan-400 flex items-center justify-center text-white">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-          </svg>
-        </div>
-        <span class="text-sm font-semibold text-white">NovaFlow</span>
+        <img
+          src="./avatar-sebas.jpg"
+          alt="Sebas la voz del llano"
+          class="w-8 h-8 rounded-full object-cover ring-1 ring-amber-400/60 shrink-0 bg-zinc-900"
+        />
+        <span class="text-sm font-semibold text-white">te lo dice sebas la voz del llano</span>
         <span class="text-zinc-700">|</span>
         <p class="text-xs text-zinc-500">© 2026 Todos los derechos reservados.</p>
       </div>
 
-      <!-- Enlaces del pie de página -->
       <div class="flex flex-wrap items-center justify-center gap-6 text-xs font-medium text-zinc-400">
-        <a href="#caracteristicas" class="hover:text-cyan-400 transition">Características</a>
-        <a href="#metricas" class="hover:text-fuchsia-400 transition">Resultados</a>
-        <a href="#contacto" class="hover:text-rose-400 transition">Privacidad</a>
-        <a href="#contacto" class="hover:text-lime-400 transition">Términos</a>
+        <a href="#servicios" class="hover:text-amber-300 transition">Servicios</a>
+        <a href="#metricas" class="hover:text-orange-400 transition">Experiencia</a>
+        <a href="#solicitar" class="hover:text-yellow-300 transition">Solicitar</a>
       </div>
     </div>
   </footer>
 
-  <!-- Script ligero para menú móvil y feedback del formulario -->
+  <!-- Script para menú móvil y redirección directa a WhatsApp -->
   <script>
+    const WHATSAPP_PHONE = '584128922191';
+
     // Alternar menú móvil
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
@@ -388,24 +549,41 @@
       mobileMenu.classList.toggle('hidden');
     });
 
-    // Cerrar menú móvil al hacer clic en un enlace
     mobileMenu.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
         mobileMenu.classList.add('hidden');
       });
     });
 
-    // Manejo del envío del formulario CTA sin recargar la página
-    const ctaForm = document.getElementById('cta-form');
-    const emailInput = document.getElementById('email-input');
+    // Función para solicitar directamente desde las tarjetas de servicio
+    function solicitarPorWhatsapp(servicio) {
+      const mensaje = `Hola Sebas, me gustaría solicitar el servicio de *${servicio}*. ¿Podrían brindarme más información y disponibilidad?`;
+      const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(mensaje)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    // Envío del formulario personalizado hacia WhatsApp
+    const whatsappForm = document.getElementById('whatsapp-form');
     const formFeedback = document.getElementById('form-feedback');
 
-    ctaForm.addEventListener('submit', (e) => {
+    whatsappForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      if (emailInput.value.trim() !== '') {
-        formFeedback.classList.remove('hidden');
-        emailInput.value = '';
-      }
+
+      const nombre = document.getElementById('client-name').value.trim();
+      const servicio = document.getElementById('service-select').value;
+      const detalles = document.getElementById('service-details').value.trim();
+
+      const mensaje = [
+        `Hola Sebas, deseo realizar una solicitud desde la web:`,
+        `• *Nombre:* ${nombre}`,
+        `• *Servicio:* ${servicio}`,
+        `• *Detalles:* ${detalles}`
+      ].join('\n');
+
+      const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(mensaje)}`;
+
+      formFeedback.classList.remove('hidden');
+      window.open(url, '_blank', 'noopener,noreferrer');
     });
   </script>
 </body>
